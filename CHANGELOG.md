@@ -5,6 +5,49 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.9.0](https://github.com/paradigmxyz/reth-core/releases/tag/v0.9.0) - 2026-12-03
+
+### Bug Fixes
+
+- Use tx_hash for transaction identity in RecoveredBlock lookups ([#88](https://github.com/paradigmxyz/reth-core/issues/88))
+- [codecs] Honor Compact len/remainder contract for zstd envelope and receipt ([#94](https://github.com/paradigmxyz/reth-core/issues/94))
+- [codecs] Frame Vec<T> elements by bytes written, not to_compact metadata ([#95](https://github.com/paradigmxyz/reth-core/issues/95))
+- [ci] Restore Cyclops trigger permissions ([#82](https://github.com/paradigmxyz/reth-core/issues/82))
+- Satisfy clippy doc markdown lint ([#62](https://github.com/paradigmxyz/reth-core/issues/62))
+
+### Dependencies
+
+- [deps] Bump evm2 to 1.0.0 ([#97](https://github.com/paradigmxyz/reth-core/issues/97))
+- [codecs] Avoid scratch allocations for bounded Compact structs ([#72](https://github.com/paradigmxyz/reth-core/issues/72))
+- [deps] Remove unused crypto dependencies ([#84](https://github.com/paradigmxyz/reth-core/issues/84))
+- [deps] Bump Swatinem/rust-cache from 2.9.2 to 2.9.3 in the ci-weekly group ([#79](https://github.com/paradigmxyz/reth-core/issues/79))
+- [deps] Bump evm2 ([#76](https://github.com/paradigmxyz/reth-core/issues/76))
+- [deps] Bump zstd to 0.14.3 ([#74](https://github.com/paradigmxyz/reth-core/issues/74))
+- [primitives] Remove revm type dependencies ([#33](https://github.com/paradigmxyz/reth-core/issues/33))
+- [deps] Track seven-day-old Cargo lockfile ([#71](https://github.com/paradigmxyz/reth-core/issues/71))
+- [deps] Update rstest requirement from 0.26.1 to 0.27.0 ([#70](https://github.com/paradigmxyz/reth-core/issues/70))
+- [deps] Bump actions/checkout ([#69](https://github.com/paradigmxyz/reth-core/issues/69))
+- [deps] Add seven-day Cargo cooldown ([#68](https://github.com/paradigmxyz/reth-core/issues/68))
+
+### Features
+
+- [codecs] Implement Compact for usize and register B512 compression ([#81](https://github.com/paradigmxyz/reth-core/issues/81))
+
+### Miscellaneous Tasks
+
+- Use snake_case lint names in Cargo.toml ([#77](https://github.com/paradigmxyz/reth-core/issues/77))
+- [ci] Enable Cyclops and fix test dependency resolution ([#67](https://github.com/paradigmxyz/reth-core/issues/67))
+- Allow Git dependency sources ([#63](https://github.com/paradigmxyz/reth-core/issues/63))
+- [ci] Use vendored dtolnay/rust-toolchain ([#61](https://github.com/paradigmxyz/reth-core/issues/61))
+
+### Performance
+
+- [primitives-traits] Hash txs before rpc block clone ([#89](https://github.com/paradigmxyz/reth-core/issues/89))
+
+### Refactor
+
+- [codecs] Inline SCALE encoding ([#83](https://github.com/paradigmxyz/reth-core/issues/83))
+
 ## [0.8.2](https://github.com/paradigmxyz/reth-core/releases/tag/v0.8.2) - 2026-09-29
 
 ### Dependencies
@@ -19,6 +62,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Miscellaneous Tasks
 
+- Release 0.8.2
 - [ci] Migrate deny and refresh gh-actions ([#55](https://github.com/paradigmxyz/reth-core/issues/55))
 - Update gh-actions and deny workflow pins ([#57](https://github.com/paradigmxyz/reth-core/issues/57))
 - Remove alloy-genesis git patch ([#54](https://github.com/paradigmxyz/reth-core/issues/54))

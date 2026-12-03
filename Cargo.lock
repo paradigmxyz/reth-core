@@ -3291,7 +3291,7 @@ checksum = "ba39f3699c378cd8970968dcbff9c43159ea4cfbd88d43c00b22f2ef10a435d2"
 
 [[package]]
 name = "reth-codecs"
-version = "0.8.2"
+version = "0.9.0"
 dependencies = [
  "alloy-consensus",
  "alloy-eips",
@@ -3315,7 +3315,7 @@ dependencies = [
 
 [[package]]
 name = "reth-codecs-derive"
-version = "0.8.2"
+version = "0.9.0"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -3325,7 +3325,7 @@ dependencies = [
 
 [[package]]
 name = "reth-primitives-traits"
-version = "0.8.2"
+version = "0.9.0"
 dependencies = [
  "alloy-consensus",
  "alloy-eip7928",
@@ -3357,7 +3357,7 @@ dependencies = [
 
 [[package]]
 name = "reth-rpc-traits"
-version = "0.8.2"
+version = "0.9.0"
 dependencies = [
  "alloy-consensus",
  "alloy-network",
@@ -3370,7 +3370,7 @@ dependencies = [
 
 [[package]]
 name = "reth-zstd-compressors"
-version = "0.8.2"
+version = "0.9.0"
 dependencies = [
  "zstd",
 ]
