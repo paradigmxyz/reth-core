@@ -12,8 +12,8 @@ description = "Commonly used zstd compressors."
 workspace = true
 
 [dependencies]
-zstd = { workspace = true, features = ["experimental"] }
+zstd = { workspace = true, features = ["experimental"], optional = true }
 
 [features]
 default = ["std"]
-std = []
+std = ["dep:zstd"]
