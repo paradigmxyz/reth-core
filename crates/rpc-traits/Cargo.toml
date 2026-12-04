@@ -19,15 +19,18 @@ reth-primitives-traits = { workspace = true, default-features = false }
 alloy-primitives.workspace = true
 alloy-consensus.workspace = true
 alloy-rpc-types-eth.workspace = true
-alloy-network.workspace = true
-alloy-signer.workspace = true
 
-# error
-thiserror.workspace = true
+# std
+alloy-network = { workspace = true, optional = true }
+alloy-signer = { workspace = true, optional = true }
+thiserror = { workspace = true, optional = true }
 
 [features]
 default = ["std"]
 std = [
+    "dep:alloy-network",
+    "dep:alloy-signer",
+    "dep:thiserror",
     "alloy-primitives/std",
     "alloy-consensus/std",
     "alloy-rpc-types-eth/std",
