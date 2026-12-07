@@ -11,7 +11,10 @@
 #![cfg_attr(docsrs, feature(doc_cfg))]
 #![cfg_attr(not(feature = "std"), no_std)]
 
+// `alloy-network` and `alloy-signer` require `std`.
+#[cfg(feature = "std")]
 mod signable;
+#[cfg(feature = "std")]
 pub use signable::{SignTxRequestError, SignableTxRequest};
 
 mod header;

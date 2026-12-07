@@ -62,6 +62,8 @@ alloy = [
     "dep:alloy-genesis",
     "dep:alloy-trie",
     "dep:reth-zstd-compressors",
+    # zstd compression needs `std`.
+    "reth-zstd-compressors/std",
 ]
 test-utils = [
     "std",

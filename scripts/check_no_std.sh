@@ -5,6 +5,8 @@ no_std_packages=(
   reth-codecs
   reth-codecs-derive
   reth-primitives-traits
+  reth-rpc-traits
+  reth-zstd-compressors
 )
 
 for package in "${no_std_packages[@]}"; do
